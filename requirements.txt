@@ -1,0 +1,12 @@
+# Crypto Trading Bot - Professional Implementation
+# Hiçbir hazır kütüphane kullanılmamıştır
+#
+# Bu proje tamamen Python standart kütüphaneleri ile geliştirilmiştir.
+# TA-Lib, pandas-ta, numpy, scipy gibi hazır teknik analiz kütüphaneleri KULLANILMAMIŞTIR.
+#
+# Tüm indikatörler matematiksel formüllerden sıfırdan kodlanmıştır.
+
+# Python >= 3.8 gereklidir
+
+# Hiçbir harici bağımlılık yoktur!
+# Tüm hesaplamalar Python built-in modülleri ile yapılmıştır.
